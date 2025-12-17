@@ -1,0 +1,523 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+#nav1{
+    height: 80px;
+    width:100vw;
+    background-color: black;
+    color: white;
+    position: fixed;
+    top:0;
+    z-index: 3;
+}
+#inp{
+    font-size: 15px;
+    border-radius: 10px;
+    padding: 7px;
+    position: relative;
+    left: 45px;
+    top:-40px;
+    width: 1090px;
+    z-index: 3;
+}
+
+#butt1{
+    height: 50px;
+    width: 90px;
+    padding: 5px;
+    position: relative;
+    left: 75px;
+    top:-40px;
+    border: 3px solid orange;
+    color: orange;
+    background-color: black;
+    cursor: pointer;
+}
+#arw{
+    height: 50px;
+    width: 70px;
+    
+}
+#word{
+    font-size: 25px;
+    position: relative;
+    top: 10px;
+    left: 5px;
+}
+#container{
+    height: 400px;
+    width: 1350px;
+    background-color: blue;
+    overflow: hidden;
+    margin: auto;
+    position: relative;
+    top: 80px;
+    box-shadow: 0 0 50px 50px rgb(204, 189, 79);
+}
+#slides{
+    height: 300px;
+    width: 4200px;
+    background-color: red;
+    margin: auto;
+    display: flex;
+    animation: slide 15s ease-in infinite;
+}
+@keyframes slide {
+    0% { transform: translateX(0);}
+    20% { transform: translateX(0);}
+
+    30% { transform: translateX(-1350px);}
+    50% { transform: translateX(-1350px);}
+
+    60% { transform: translateX(-2700px);}
+    80% { transform: translateX(-2700px);}
+    100% { transform: translateX(0);}
+
+}
+#slides img{
+    height: 400px;
+    width: 1350px;
+}
+
+#prd1{
+    height:390px;
+    width: 300px;
+    border-radius: 10px;
+    border: 2px solid black;
+    background-color:white;
+    position: relative;
+    top: 150px;
+    left: 25px;
+}
+
+
+#prd2 img{
+   height: 200px;
+   width: 250px;
+   position: relative;
+   top: 45px;
+   left: 23px;
+
+}
+#prd3 img{
+   height: 200px;
+   width: 250px;
+   position: relative;
+   top: 45px;
+   left: 23px;
+
+}
+#prd4 img{
+   height: 200px;
+   width: 250px;
+   position: relative;
+   top: 45px;
+   left: 23px;
+
+}
+#prd5 img{
+   height: 200px;
+   width: 250px;
+   position: relative;
+   top: 45px;
+   left: 23px;
+
+}
+#prd6 img{
+   height: 200px;
+   width: 250px;
+   position: relative;
+   top: 45px;
+   left: 23px;
+
+}
+#prd7 img{
+   height: 200px;
+   width: 250px;
+   position: relative;
+   top: 45px;
+   left: 23px;
+
+}
+#prd8 img{
+   height: 200px;
+   width: 250px;
+   position: relative;
+   top: 45px;
+   left: 23px;
+
+}
+#prd2{
+    height:390px;
+    width: 300px;
+    border-radius: 10px;
+    border: 2px solid black;
+    background-color:rgb(255, 255, 255);
+    position: relative;
+    top: -244px;
+    left: 355px;
+}
+#prd3{
+    height:390px;
+    width: 300px;
+    border-radius: 10px;
+    border: 2px solid black;
+    background-color:rgb(255, 255, 255);
+    position: relative;
+    top: -635px;
+    left: 685px;
+}
+#prd4{
+    height:390px;
+    width: 300px;
+    border-radius: 10px;
+    border: 2px solid black;
+    background-color:rgb(255, 255, 255);
+    position: relative;
+    top: -1030px;
+    left: 1020px;
+}
+#prd5{
+    height:390px;
+    width: 300px;
+    border-radius: 10px;
+    border: 2px solid black;
+    background-color:rgb(255, 255, 255);
+    position: relative;
+    top: -1000px;
+    left: 25px;
+}
+#prd6{
+    height:390px;
+    width: 300px;
+    border-radius: 10px;
+    border: 2px solid black;
+    background-color:rgb(255, 255, 255);
+    position: relative;
+    top: -1395px;
+    left: 355px;
+}
+#prd7{
+    height:390px;
+    width: 300px;
+    border-radius: 10px;
+    border: 2px solid black;
+    background-color:rgb(255, 255, 255);
+    position: relative;
+    top: -1790px;
+    left: 685px;
+}
+#prd8{
+    height:390px;
+    width: 300px;
+    border-radius: 10px;
+    border: 2px solid black;
+    background-color:rgb(255, 255, 255);
+    position: relative;
+    top: -2182px;
+    left: 1020px;
+}
+#sam{
+    text-align: center;
+    position: relative;
+    top: 20px;
+}
+#iph{
+    text-align: center;
+    position: relative;
+    top: 20px;
+}
+#onp{
+    text-align: center;
+    position: relative;
+    top: 20px;
+}
+#vivo{
+    text-align: center;
+    position: relative;
+    top: 20px;
+}
+#oppo{
+    text-align: center;
+    position: relative;
+    top: 20px;
+}
+#mtrl{
+    text-align: center;
+    position: relative;
+    top: 20px;
+}
+#google{
+    text-align: center;
+    position: relative;
+    top: 20px;
+}
+#iqoo{
+    text-align: center;
+    position: relative;
+    top: 20px;
+}
+#anc1{
+    font-size: 22px;
+    position: relative;
+    top: 50px;
+    left: 80px;
+}
+#anc3{
+    font-size: 22px;
+    position: relative;
+    top: 50px;
+    left: 80px;
+}
+#anc5{
+    font-size: 22px;
+    position: relative;
+    top: 50px;
+    left: 100px;
+}
+#anc7{
+    font-size: 22px;
+    position: relative;
+    top: 50px;
+    left: 110px;
+}
+#anc9{
+    font-size: 22px;
+    position: relative;
+    top: 50px;
+    left: 120px;
+}
+#anc11{
+    font-size: 22px;
+    position: relative;
+    top: 50px;
+    left: 60px;
+}
+#anc13{
+    font-size: 22px;
+    position: relative;
+    top: 50px;
+    left: 90px;
+}
+#anc15{
+    font-size: 22px;
+    position: relative;
+    top: 50px;
+    left: 80px;
+}
+#prd1 img{
+   height: 200px;
+   width: 250px;
+   position: relative;
+   top: 45px;
+   left: 23px;
+
+}
+
+
+#h3{
+    text-align: center;
+    position: relative;
+    top: 55px;
+}
+#hr{
+    border:0.5px solid rgb(107, 102, 102);
+    position: relative;
+    top: 70px;
+}
+#anc2{
+    position: relative;
+    top: 80px;
+    font-size: 23px;
+    left: 50px;
+    color: blue;
+    display: block;
+    width: 245px;
+}
+#anc4{
+    position: relative;
+    top: 80px;
+    font-size: 23px;
+    left: 50px;
+    color: blue;
+    display: block;
+    width: 245px;
+}
+#anc6{
+    position: relative;
+    top: 80px;
+    font-size: 23px;
+    left: 50px;
+    color: blue;
+    display: block;
+    width: 245px;
+}
+#anc8{
+    position: relative;
+    top:80px;
+    font-size: 23px;
+    left: 50px;
+    color: blue;
+    display: block;
+    width: 245px;
+}
+#anc10{
+    position: relative;
+    top: 80px;
+    font-size: 23px;
+    left: 50px;
+    color: blue;
+    display: block;
+    width: 245px;
+}
+#anc12{
+    position: relative;
+    top: 80px;
+    font-size: 23px;
+    left: 50px;
+    color: blue;
+    display: block;
+    width: 245px;
+}
+#anc14{
+    position: relative;
+    top: 80px;
+    font-size: 23px;
+    left: 50px;
+    color: blue;
+    display: block;
+    width: 245px;
+}
+#anc16{
+    position: relative;
+    top: 80px;
+    font-size: 23px;
+    left: 50px;
+    color: blue;
+    display: block;
+    width: 245px;
+}
+#foot{
+    height: 400px;
+    width: 100vw;
+    background-color:#16315a;
+    position: relative;
+    top: -2150px;
+ 
+}
+#btt{
+    display: inline-block;
+    position: relative;
+    padding-left: 645px;
+    background-color: #3c5574;
+    display: flex;
+    align-items: center;
+    height: 40px;
+    width: 100vw;
+    color: white;
+    text-align: center;
+}
+#hr2{
+    position: relative;
+    border: 2px solid #3c5574;
+}
+#uo{
+    height: 200px;
+    width: 200px;
+    background-color:#16315a;
+    list-style-type:none;
+    color: white;
+    position: relative;
+    top: 60px;
+    left: 50px;
+    text-align: center;
+    line-height: 30px;
+}
+#uo2{
+    height: 200px;
+    width: 200px;
+    background-color:#16315a;
+    color: white;
+    list-style-type:none;
+    position: relative;
+    top: -147px;
+    left: 400px;
+    text-align: center;
+    line-height: 30px;
+}
+#uo3{
+    height: 200px;
+    width: 200px;
+    background-color:#16315a;
+    color: white;
+    list-style-type:none;
+    position: relative;
+    top: -347px;
+    left: 750px;
+    text-align: center;
+    line-height: 30px;
+}
+#foot ul li:hover{
+    text-decoration: underline;
+}
+#uo4{
+    height: 200px;
+    width: 200px;
+    background-color:#16315a;
+    color: white;
+    list-style-type:none;
+    position: relative;
+    top: -547px;
+    left: 1100px;
+    text-align: center;
+    line-height: 30px;
+}
+#para{
+    height: 80px;
+    color:white;
+    position: relative;
+    top: -527px;
+    width: 100vw;
+    background-color: #16315a;
+    text-align: center;
+    line-height: 20px;
+}
+.bol{
+    font-size: 20px;
+    font-weight: 700;
+}
+#word1{
+  position: relative;
+  top: -535px;
+  left: 595px;
+  z-index: 2;
+  color: white;
+  font-size: 25px;
+}
+#arw1{
+    height: 50px;
+    width: 70px;   
+    position: relative;
+    background: none;
+    top: -555px;
+    left: 594px;
+    border: none;
+}
+body{
+    background-color: rgb(143, 151, 156);
+    height:900px;
+}
+#chuttad{
+    height: 500px;
+    width: 100vw;
+    position: relative;
+    top:-2072px;
+}
+#chut{
+    height: 500px;
+    width: 100vw;
+    background-size: cover;
+}

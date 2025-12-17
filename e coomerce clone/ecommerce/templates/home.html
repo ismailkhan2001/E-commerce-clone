@@ -1,0 +1,138 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href='{% static 'style.css' %}'>
+    {% block extra_css %}{% endblock extra_css %}
+</head>
+<body>
+   
+    <nav id="nav1">
+
+        <h3 id="word">anazon</h3>
+        <img src="{% static "images/arrow.png" %}" id="arw">
+        <input type="text" placeholder="Search anything" id="inp">
+        <a href="{% url "signin" %}"><button type="button"  id="butt1">Logout</button></a>
+    </nav>
+     {% block  content%}
+    <div id="container">
+        <div id="slides">
+            <img src="{% static "images/img1.jpeg" %}">
+            <img src="{% static "images/img2.jpeg" %}">
+            <img src="{% static "images/img3.jpeg" %}">
+
+        </div>
+    </div>
+
+    <div id="prd1">
+        <h2 id="sam">SamSung</h2>
+        <a href="#"><img src="{% static "images/prod1.jpeg" %}"></a>
+        <a href="#" id="anc1" style="text-decoration:none;color:purple">Galaxy S24 5G </a>
+        <h3 id="h3">$800</h5>
+        <hr id="hr">
+        <a href="javascript:void(0)" onclick="gotodetails(1)" id="anc2" style="text-decoration:none">Shop now</a>
+    </div>
+    <div id="prd2">
+        <h2 id="iph">Apple</h2>
+        <a href="#"><img src="{% static "images/prod2.jpeg" %}"></a>
+        <a href="#" id="anc3" style="text-decoration:none;color:purple">iPhone 16 Pro Max</a>
+        <h3 id="h3">$900</h5>
+        <hr id="hr">
+        <a href="javascript:void(0)" onclick="gotodetails(2)" id="anc4" style="text-decoration:none;">Shop now</a>
+    </div>
+     <div id="prd3">
+        <h2 id="onp">OnePlus</h2>
+        <a href="#"><img src="{% static "images/prod3.jpeg" %}"></a>
+        <a href="#" id="anc5" style="text-decoration:none;color:purple">OnePlus 13</a>
+        <h3 id="h3">$600</h5>
+        <hr id="hr">
+        <a href="javascript:void(0)" onclick="gotodetails(3)"id="anc6" style="text-decoration:none;">Shop now</a>
+    </div>
+     <div id="prd4">
+        <h2 id="vivo">Vivo</h2>
+        <a href="#"><img src="{% static "images/prod4.jpeg" %}"></a>
+        <a href="#" id="anc7" style="text-decoration:none;color:purple">X200 Pro</a>
+        <h3 id="h3">$200</h5>
+        <hr id="hr">
+        <a href="javascript:void(0)" onclick="gotodetails(4)"id="anc8" style="text-decoration:none;">Shop now</a>
+    </div>
+    <div id="prd5">
+        <h2 id="oppo">OPPO</h2>
+        <a href="#"><img src="{% static "images/prod5.jpeg" %}"></a>
+        <a href="#" id="anc9" style="text-decoration:none;color:purple">oppo f31 pro</a>
+        <h3 id="h3">$150</h5>
+        <hr id="hr">
+        <a href="javascript:void(0)" onclick="gotodetails(5)"id="anc10" style="text-decoration:none;">Shop now</a>
+    </div>
+    <div id="prd6">
+        <h2 id="mtrl">Motorola</h2>
+        <a href="#"><img src="{% static "images/prod6.jpeg" %}"></a>
+        <a href="#" id="anc11" style="text-decoration:none;color:purple"> Motorolo Edge 50 Pro</a>
+        <h3 id="h3">$170</h5>
+        <hr id="hr">
+        <a href="javascript:void(0)" onclick="gotodetails(6)"id="anc12" style="text-decoration:none;">Shop now</a>
+    </div>
+    <div id="prd7">
+        <h2 id="google">Google</h2>
+        <a href="#"><img src="{% static "images/prod7.jpeg" %}"></a>
+        <a href="#" id="anc13" style="text-decoration:none;color:purple">Google 9 pro </a>
+        <h3 id="h3">$100</h5>
+        <hr id="hr">
+        <a href="javascript:void(0)" onclick="gotodetails(7)"id="anc14" style="text-decoration:none;">Shop now</a>
+    </div>
+    <div id="prd8"> 
+        <h2 id="iqoo">iQOO</h2>
+        <a href="#"><img src="{% static "images/prod8.jpeg" %}"></a>
+        <a href="#" id="anc15" style="text-decoration:none;color:purple"> iQOO Neo 9 Pro </a>
+        <h3 id="h3">$300</h5>
+        <hr id="hr">
+        <a href="javascript:void(0)" onclick="gotodetails(8)"id="anc16" style="text-decoration:none;">Shop now</a>
+    </div>
+<footer id="foot"> 
+        <a href="javascript:void(0)" onclick="goTop()"><span id="btt">Back to top</span></a>
+        <hr id="hr2">
+         <ul id="uo">
+            <li class="bol">Get to Know Us</li> 
+            <li>Career</li> 
+            <li>Blog</li> 
+            <li>Amazon Devices</li> 
+        </ul>
+        <ul id="uo2">
+            <li class="bol">Amazon Pay Products</li> 
+            <li>Amazon Business Card</li> 
+            <li>Shop with Points</li> 
+            <li>Reload Your Balance</li> 
+            <li>Amazon Currency Converter</li>
+        </ul>
+        <ul id="uo3">
+            <li class="bol">Make Money with Us</li> 
+            <li>Sell products on Amazon</li> 
+            <li>Sell on Amazon Business</li> 
+            <li>Sell apps on Amazon</li> 
+            <li>Self-Publish with Us</li>
+            <li>Host an Amazon Hub</li>  
+        </ul>
+        <ul id="uo4">
+            <li class="bol">Make Money with Us</li> 
+            <li>Sell products on Amazon</li> 
+            <li>Sell on Amazon Business</li> 
+            <li>Sell apps on Amazon</li> 
+            <li>Self-Publish with Us</li>
+            <li>Host an Amazon Hub</li>  
+        </ul>
+         <h3 id="word1">anazon</h3>
+        <img src="{% static arrow %}" id="arw1">
+        <pre id="para">Conditions of Use  Privacy Notice  Consumer Health Data Privacy Disclosure  Your Ads Privacy Choices<
+   © 1996-2025, Amazon.com, Inc. or its affiliates </pre>
+</footer>
+<div id="chuttad">
+    <img src="{% static thank %}" id="chut">
+</div>
+<script src="{% static "style.js" %}" ></script>
+ {% endblock content %}
+
+</body>
+</html>

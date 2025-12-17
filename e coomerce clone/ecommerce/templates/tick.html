@@ -1,0 +1,24 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static "tick.css" %}">
+    {% block head %}{% endblock head %}
+</head>
+<body>
+    <div class="tick-container">
+        <svg class="checkmark" viewBox="0 0 52 52">
+            <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none"/>
+            <path class="checkmark-check" fill="none" d="M14 27l7 7 16-16"/>
+        </svg>
+        <h1 id="message">{% block message %}Payment Successful{% endblock message %}</h1>
+        <a id="done"{% block link %}href="/"{% endblock link %} >Done</a>
+    </div>
+<script>
+
+</script>    
+</body>
+</html>

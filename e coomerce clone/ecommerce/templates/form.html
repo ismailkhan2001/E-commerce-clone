@@ -1,0 +1,84 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static "detail.css" %}">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+</head>
+<body>
+    <div id="form">
+        <h1 id="formh1">Samsung Galaxy S24</h1>  
+        <div id="innerbody"> 
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" placeholder="Enter your first name">
+            <br>
+            <br>
+            <label id="l1" for="lname">Last Name</label>
+            <input type="text" id="lname" placeholder="Enter your last name">
+            <br>
+            <br>
+            <label for="s1" id="l2">State</label>
+            <select id="s1">
+                <option>Karnataka</option>
+                <option>Maharashtra</option>
+                <option>Tamil Nadu</option>
+                <option>Kerala</option>
+            </select>
+            <br>
+            <br>
+            <label for="desc" id="l3">Address</label>
+            <textarea rows="6" cols="25" id="desc" placeholder="Enter Address"></textarea>
+            <br>
+            <br>
+            <label for="s2" id="l4">City</label>
+            <select id="s2">
+                <option>Bengaluru</option>
+                <option>Mumbai</option>
+                <option>Chennai</option>
+                <option>Thiruvantapuram</option>
+            </select>
+            <br>
+            <br>
+            <label for="desc2" id="l5">Phone Number</label>
+            <textarea rows="2" cols="15" id="desc2"></textarea>
+            <br>
+            <br>
+            <h1 id="formh2">Price : $800</h1>
+            <a id="pay"href="javascript:void(0)" onclick="gototick()" >Pay $800</a>
+            <a href="javascript:void(0)" onclick="previous()" id="cancel">Cancel</a>
+        </div>
+    </div>
+    <script>
+        const product={
+            1:{name:"Samsung Galaxy S24",price:"Price : $800",pay:"Pay $800"},
+            2:{name:"iPhone 16 Pro Max",price:"Price : $900",pay:"Pay $900"},
+            3:{name:"OnePlus 13",price:"Price : $600",pay:"Pay $600"},
+            4:{name:"Vivo X200",price:"Price : $200",pay:"Pay $200"},
+            5:{name:"oppo f31 pro",price:"Price : $150",pay:"Pay $150"},
+            6:{name:"Motorola Edge 50 pro",price:"Price : $170",pay:"Pay $170"},
+            7:{name:"Google 9 pro",price:"Price : $100",pay:"Pay $100"},
+            8:{name:"iQOO Neo 9 pro",price:"Price : $300",pay:"Pay $300"}
+        };
+            const url=new URLSearchParams(window.location.search);
+            const id=url.get("id");
+            document.getElementById("formh1").innerText=product[id].name;
+            document.getElementById("formh2").innerText=product[id].price;
+            document.getElementById("pay").innerText=product[id].pay;
+        function previous(){
+            const url=new URLSearchParams(window.location.search);
+            const id=url.get("id");  
+            window.location.href="/details/?id="+id;
+                    
+        }
+        function gototick(){
+            window.location.href="/ticks/?id="+id;
+        
+        }
+         
+    </script>
+</body>
+</html>

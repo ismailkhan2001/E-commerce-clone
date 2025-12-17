@@ -1,0 +1,61 @@
+
+
+.tick-container {
+  width: 500px;
+  height: 500px;
+  border: 2px solid black;
+  position: relative;
+  top: 20px;
+  left: 420px;
+}
+
+.checkmark {
+  position: relative;
+  left: 130px;
+  width: 250px;
+  height: 250px;
+  stroke-width: 4;
+  stroke-miterlimit: 10;
+  box-shadow: inset 0px 0px 0px #4CAF50;
+  border-radius: 50%;
+}
+
+.checkmark-circle {
+  stroke-dasharray: 166;
+  stroke-dashoffset: 166;
+  stroke-width: 4;
+  stroke: #4CAF50;
+  animation: stroke 0.6s cubic-bezier(0.65, 0, 0.45, 1) forwards;
+}
+
+.checkmark-check {
+  stroke-dasharray: 48;
+  stroke-dashoffset: 48;
+  stroke: #4CAF50;
+  animation: stroke 0.3s cubic-bezier(0.65, 0, 0.45, 1) 0.6s forwards;
+}
+
+@keyframes stroke {
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+#message{
+    text-align: center;
+    position: relative;
+    top: 20px;
+}
+#done{
+    font-size: 21px;
+    text-decoration: none;
+    display:block;
+    background-color: blue;
+    height: 40px;
+    width: 410px;
+    color: white;
+    text-align: center;
+    position: relative;
+    left: 45px;
+    top: 100px;
+    padding-top: 10px;
+}
